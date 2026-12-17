@@ -1,0 +1,5 @@
+name: 'LAN Inventory Test'
+packageKey: 'lan-inventory-test'
+permissions:
+  lan: {}
+  discovery: {}

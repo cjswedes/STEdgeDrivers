@@ -1,0 +1,10 @@
+name: inventory-test-b
+components:
+  - id: main
+    capabilities:
+    - id: switch
+      version: 1
+    - id: switchLevel
+      version: 1
+    - id: momentary
+      version: 1

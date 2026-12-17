@@ -1,0 +1,6 @@
+name: inventory-control
+components:
+  - id: main
+    capabilities:
+    - id: momentary
+      version: 1
